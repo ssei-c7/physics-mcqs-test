@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Physics MCQ Practice — Units</title>
+  <link rel="icon" type="image/x-icon" href="ssei_logo.png">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;800&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- html2canvas + jsPDF (for PDF containing JPG pages) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+
+  <!-- Script -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div id="app" class="app">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">PH</div>
+        <div class="title">Physics MCQ Practice</div>
+      </div>
+      <nav class="nav">
+        <button id="homeBtn" class="btn small">Chapters</button>
+      </nav>
+    </header>
+
+    <!-- Home / Chapters -->
+    <main id="homeView" class="view home-view">
+      <section class="hero">
+        <h1>Choose a Chapter</h1>
+        <p class="sub">Interactive multiple-choice practice — responsive and modern design.</p>
+      </section>
+
+      <section id="chapters" class="chapters-grid">
+        <!-- Chapter cards injected by script -->
+      </section>
+    </main>
+
+    <!-- Quiz View -->
+    <main id="quizView" class="view quiz-view hidden">
+      <div class="quiz-panel card">
+        <div class="quiz-top">
+          <div id="chapterTitle" class="chapter-title"></div>
+          <div id="progressText" class="progress-text">0 / 0</div>
+        </div>
+
+        <div id="questionCard" class="question-area">
+          <div id="questionText" class="question-text"></div>
+
+          <ul id="optionsList" class="options-list" role="list">
+            <!-- options injected -->
+          </ul>
+
+          <div class="controls">
+            <button id="nextBtn" class="btn small" disabled>Next</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Results View -->
+    <main id="resultsView" class="view results-view hidden">
+      <section class="results-card card" id="resultsCard">
+        <h2>Results</h2>
+
+        <div id="detailedResults" class="detailed-results">
+          <!-- Answer details injected here -->
+        </div>
+
+        <div id="finalScore" class="score bottom-score"></div>
+
+        <div class="results-actions">
+          <button id="downloadBtn" class="btn">Download PDF of MCQs</button>
+          <button id="retryBtn" class="btn ghost">Back to Chapters</button>
+          <button id="downloadBtn" class="btn">Download PDF of MCQs</button>
+          <button id="retryBtn" class="btn ghost">Back to Chapters</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <small>Made by Syed Qammar Ali • For Class 10th C • Revision of Send-Up Exams</small>
+    </footer>
+  </div>
+</body>
+</html>
